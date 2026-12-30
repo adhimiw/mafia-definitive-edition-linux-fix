@@ -132,3 +132,14 @@ reaches the intro cutscene. Note `wintrust.dll` here is rebuilt
 with the full Wine export list (127 exports, incl.
 `WintrustAddActionID` at ordinal 116) — earlier partial stubs
 abort under some Proton versions.
+
+## Upstream submissions
+
+- protonfixes (umu/GE-Proton): https://github.com/open-wine-components/umu-protonfixes/pull/724
+  (`gamefixes-steam/1030840.py` implementing the steps above)
+- SteamDB detection (Illusion Engine via `sds_retail/`):
+  https://github.com/SteamDatabase/FileDetectionRuleSets/pull/951
+- Valve Proton itself: no PR — Valve's repo bans LLM/AI contributions
+  (`AGENTS.md`), and this fix does not belong in Wine/Proton proper.
+- SteamDB app data: auto-synced from Steam; their GitHub issue
+  tracker is archived and data is not manually editable.
